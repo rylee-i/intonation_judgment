@@ -1,0 +1,9 @@
+﻿Ver,ListNo,Blockcount,Trialcount,TrialInBlock,stimuNO,Group,VTone,OTone,Focus,Inton,Wav,StiDuration,CorrectKey,CorrectKey_B,AnsA,AnsB,Subj,Verb,Obj,Sentence,Answer,audio,audioPath
+0,0,0,1,0,3,S1,3,1,M,S,003_IFP_S1_T3T1_MS.wav,2018,1,2,1,2,小孙,养,猫,小孙养猫。,ansc,IFP/003_IFP_S1_T3T1_MS.wav,resources/audio/IFP/003_IFP_S1_T3T1_MS.wav
+0,0,0,2,0,37,S5,3,1,W,Q,037_IFP_S5_T3T1_WQ.wav,1445,2,1,2,1,小杨,煮,虾,小杨煮虾？,ansq,IFP/037_IFP_S5_T3T1_WQ.wav,resources/audio/IFP/037_IFP_S5_T3T1_WQ.wav
+0,0,0,3,0,10,S2,2,2,I,S,010_IFP_S2_T2T2_IS.wav,2023,1,2,1,2,小陈,砸,墙,小陈砸墙。,ansc,IFP/010_IFP_S2_T2T2_IS.wav,resources/audio/IFP/010_IFP_S2_T2T2_IS.wav
+0,0,0,4,0,54,S7,1,3,I,Q,054_IFP_S7_T1T3_IQ.wav,1733,2,1,2,1,小方,吃,饼,小方吃饼？,ansq,IFP/054_IFP_S7_T1T3_IQ.wav,resources/audio/IFP/054_IFP_S7_T1T3_IQ.wav
+0,0,0,5,0,28,S4,1,2,F,S,028_IFP_S4_T1T2_FS.wav,1829,1,2,1,2,小何,削,梨,小何削梨。,ansc,IFP/028_IFP_S4_T1T2_FS.wav,resources/audio/IFP/028_IFP_S4_T1T2_FS.wav
+0,0,0,6,0,24,S3,1,2,F,Q,024_IFP_S3_T1T2_FQ.wav,1587,2,1,2,1,小吴,搬,床,小吴搬床？,ansq,IFP/024_IFP_S3_T1T2_FQ.wav,resources/audio/IFP/024_IFP_S3_T1T2_FQ.wav
+0,0,0,7,0,41,S6,1,4,W,S,041_IFP_S6_T1T4_WS.wav,1356,1,2,1,2,小罗,切,蒜,小罗切蒜。,ansc,IFP/041_IFP_S6_T1T4_WS.wav,resources/audio/IFP/041_IFP_S6_T1T4_WS.wav
+0,0,0,8,0,63,S8,4,1,M,Q,063_IFP_S8_T4T1_MQ.wav,1917,2,1,2,1,小马,种,花,小马种花？,ansq,IFP/063_IFP_S8_T4T1_MQ.wav,resources/audio/IFP/063_IFP_S8_T4T1_MQ.wav
